@@ -62,7 +62,7 @@ The recommender finds the hidden product almost four times as often as the popul
 
 ## Repository contents
 
-- `Shopper_Spectrum_Task3.ipynb`: full analysis (cleaning, EDA, RFM, clustering, recommender, saving the models)
+- `Shopper_Spectrum.ipynb`: full analysis (cleaning, EDA, RFM, clustering, recommender, saving the models)
 - `app.py`: Streamlit app
 - `segmentation_model.json`: scaler values, cluster centres and segment names
 - `product_neighbors.json`: the 10 most similar products for every product
