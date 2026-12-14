@@ -3,7 +3,7 @@
 Machine-learning project on 12 months of online-retail transactions. It segments customers with **RFM analysis and K-Means** and recommends similar products with **item-based collaborative filtering**. Both are available in a Streamlit web app.
 
 Live app: https://shopper-spectrum-customer-segmentation-qstjfyzkehmqpudrb9ojsh.streamlit.app/
-Video walkthrough:[paste your video link here]
+Video walkthrough:https://drive.google.com/file/d/1gSGn6pNv1ow9KM-2JVy_wgqi6pbLHgFa/view?usp=drive_link
 Author:Vullenga manik
 
 ## Why this matters
